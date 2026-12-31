@@ -35,15 +35,16 @@ document.addEventListener("DOMContentLoaded", () => {
         "umbra-games": {
             title: "Umbra Games",
             status: "Mission 1 jouable",
-            summary: "Escape game web interactif articulé autour d'énigmes informatiques, avec chronomètre et classement.",
-            context: "Un escape game dans le navigateur, construit autour d'énigmes informatiques. La mission 1 est terminée, les missions 2 et 3 restent à développer.",
+            period: "Juillet 2025 – Octobre 2025 (l'essentiel), puis évolutions ponctuelles",
+            summary: "Une trilogie d'escape games imaginée autour de l'informatique, dont la première mission est jouable.",
+            context: "J'ai voulu créer des énigmes autour de l'informatique, en les intégrant dans un univers narratif.",
             goal: "Objectif : faire résoudre des énigmes contre la montre et comparer les scores grâce à un classement.",
             critique: [
-                "J'aurais dû tenir un journal IA : noter mes demandes, les réponses retenues et ce que j'ai vérifié ou réécrit.",
-                "Trois missions prévues d'entrée, c'était ambitieux : mieux vaut finaliser et faire tester chacune avant la suivante.",
-                "La sécurité du classement (requêtes SQL, scores envoyés par le navigateur) mérite une vérification dédiée.",
+                "Prévoir trois missions d'emblée était ambitieux.",
+                "Le classement dépendait de PHP, ce qui a compliqué l'hébergement.",
+                "Un journal IA m'aurait permis de distinguer ce que j'ai écrit, vérifié ou repris."
             ],
-            tags: ["HTML/CSS", "JavaScript", "PHP", "SQL"],
+            tags: ["JavaScript", "PHP", "HTML/CSS", "SQL"],
             links: [
                 { label: "Code", href: "https://github.com/DAHORD-08/umbra-games/" },
                 { label: "Démo", href: "https://umbra-games.x10.mx/" }
@@ -52,15 +53,16 @@ document.addEventListener("DOMContentLoaded", () => {
         "aida": {
             title: "AI Daily Assist (AIDA)",
             status: "v3.1",
-            summary: "Outil CLI multifonction regroupant veille, recherches, utilitaires et suivi quotidien.",
-            context: "Un outil en ligne de commande qui réunit veille d'actualités, Wikipédia, définitions, générateurs, minuteur et liste de tâches.",
-            goal: "Objectif : regrouper les petits services du quotidien au même endroit.",
+            period: "Octobre 2025 - Avril 2026",
+            summary: "Une boîte à outils du quotidien, utilisable depuis le terminal.",
+            context: "Ce projet Python rassemble plusieurs petits services que l'on va souvent chercher sur des sites différents.",
+            goal: "Objectif : accéder à ces outils depuis un seul programme.",
             critique: [
-                "J'aurais dû tenir un journal IA pour distinguer clairement ma part de travail de l'aide reçue.",
-                "Le projet accumule beaucoup de fonctions : j'aurais pu en choisir moins et les approfondir.",
-                "Des tests automatisés et une gestion soignée des pannes réseau le rendraient plus fiable.",
+                "J'ai ajouté beaucoup de fonctions, au risque de ne pas toutes les approfondir.",
+                "Des tests et une meilleure gestion des pannes réseau le rendraient plus fiable.",
+                "Je n'ai pas gardé de journal IA, ce qui rend ma part de travail plus difficile à retracer."
             ],
-            tags: ["Python", "HTML/CSS"],
+            tags: ["Python"],
             links: [
                 { label: "Code", href: "https://github.com/DAHORD-08/AI-Daily-Assist/" },
                 { label: "Démo", href: "https://dahord-08.github.io/AI-Daily-Assist/" }
@@ -69,14 +71,15 @@ document.addEventListener("DOMContentLoaded", () => {
         "chess-royale": {
             title: "Chess Royale",
             status: "Bêta 1.0",
-            summary: "Jeu d'échecs local combinant règles classiques et mécanique de cartes.",
-            context: "Un jeu d'échecs à jouer sur le même appareil, inspiré d'un concept de Lux (YouTube).",
-            goal: "Objectif : ajouter aux règles classiques une mécanique de cartes à la Clash Royale.",
+            period: "Novembre 2025",
+            summary: "Les échecs classiques, bousculés par des cartes inspirées de Clash Royale.",
+            context: "Une vidéo de Lux m'a donné le point de départ, que j'ai développé en jeu web.",
+            goal: "Objectif : renouveler la stratégie des échecs sans en perdre les règles de base.",
             critique: [
-                "Les interactions entre cartes et règles classiques demandent des tests systématiques.",
-                "L'équilibrage des cartes devrait s'appuyer sur des parties jouées par d'autres personnes.",
+                "Les interactions entre cartes et règles classiques demandent davantage de tests.",
+                "L'équilibrage devrait s'appuyer sur des retours d'autres joueurs."
             ],
-            tags: ["HTML/CSS", "JavaScript"],
+            tags: ["JavaScript", "HTML/CSS"],
             links: [
                 { label: "Code", href: "https://github.com/DAHORD-08/Chess-Royale/" },
                 { label: "Démo", href: "https://dahord-08.github.io/Chess-Royale/" }
@@ -85,12 +88,13 @@ document.addEventListener("DOMContentLoaded", () => {
         "pixel-peril": {
             title: "Pixel Péril",
             status: "Terminé",
-            summary: "Jeu 2D sur Android axé sur l'esquive d'ennemis et la prise en main rapide.",
-            context: "Un jeu 2D pour Android réalisé avec Godot, à partir d'un tutoriel de Tuto Unity FR que j'ai adapté.",
-            goal: "Objectif : proposer un jeu d'esquive que l'on prend en main immédiatement.",
+            period: "Décembre 2025",
+            summary: "Un petit jeu mobile où il faut éviter les ennemis le plus longtemps possible.",
+            context: "Un projet réalisé avec Godot pour découvrir la création d'un jeu, du premier écran à la version jouable.",
+            goal: "Objectif : obtenir un jeu complet que l'on comprend immédiatement.",
             critique: [
-                "En partant d'un tutoriel, j'aurais dû noter précisément ce que j'ai repris et ce que j'ai changé.",
-                "La difficulté et la progression gagneraient à être réglées après des essais par d'autres joueurs.",
+                "J'aurais dû noter ce que je reprenais du tutoriel et ce que je changeais.",
+                "La difficulté gagnerait à être réglée après des essais par d'autres joueurs.",
             ],
             tags: ["Godot Engine", "GDScript"],
             links: [
@@ -99,16 +103,17 @@ document.addEventListener("DOMContentLoaded", () => {
             ]
         },
         "nsi-sim": {
-            title: "NSI Simulation — Évolution",
+            title: "Simulation Évolution — NSI",
             status: "Terminé",
-            summary: "Proof of Concept de simulation 2D en équipe de 5 personnes en NSI.",
-            context: "Un projet de spécialité NSI mené à cinq : planification, logique back-end et interface.",
-            goal: "Objectif : démontrer la faisabilité d'un jeu de simulation d'évolution en 2D (proof of concept).",
+            period: "Février 2026",
+            summary: "Un proof of concept en Python, mené à cinq.",
+            context: "En spécialité NSI, notre équipe a travaillé sur la planification, la logique et l'interface.",
+            goal: "Objectif : montrer qu'une simulation de l'évolution en 2D était réalisable.",
             critique: [
-                "La répartition des rôles et les décisions d'équipe auraient dû être mieux documentées.",
-                "Des tests de la logique de simulation auraient facilité l'assemblage du travail de chacun.",
+                "La répartition des rôles et nos décisions auraient dû être mieux documentées.",
+                "Tester la logique plus tôt aurait facilité l'assemblage du travail de chacun.",
             ],
-            tags: ["Python", "Git"],
+            tags: ["Python", "GitHub Desktop"],
             links: [
                 { label: "Code", href: "https://github.com/DAHORD-08/nsi-simulation-evolution" }
             ]
@@ -116,12 +121,13 @@ document.addEventListener("DOMContentLoaded", () => {
         "warriors": {
             title: "Warriors",
             status: "En développement",
-            summary: "Jeu de combats de boss dans une arène, réalisé entre amis avec Unity.",
-            context: "Le joueur enchaîne des combats de plus en plus durs et retourne dans sa cellule entre deux affrontements, où l'histoire se dévoile peu à peu.",
-            goal: "Objectif : lier la progression des combats à un récit, avec un mode Hardcore à 1 PV pour rejouer les boss vaincus.",
+            period: "Depuis juillet 2026",
+            summary: "Un jeu Unity qui mêle combats de boss et récit.",
+            context: "Enlevé sous les yeux de ses parents, le héros enchaîne les combats et découvre son histoire entre deux affrontements.",
+            goal: "Objectif : faire avancer le récit au fil des combats, avec plusieurs difficultés, mécaniques, quêtes et modes de jeu.",
             critique: [
-                "L'histoire et le nombre de phases sont ambitieux : il faut d'abord finir un combat complet et le faire tester.",
-                "La répartition des tâches dans l'équipe mérite d'être notée dès le départ."
+                "Le scénario est ambitieux : la priorité est d'avoir un combat complet et testé.",
+                "La répartition des tâches dans l'équipe est claire, mais elle mériterait d'être écrite."
             ],
             tags: ["Unity", "C#"],
             links: [
@@ -134,6 +140,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const closeBtn = document.getElementById("modal-close");
     const modalTitle = document.getElementById("modal-title");
     const modalStatus = document.getElementById("modal-status");
+    const modalPeriod = document.getElementById("modal-period");
     const modalSummary = document.getElementById("modal-summary");
     const modalContext = document.getElementById("modal-context");
     const modalCritique = document.getElementById("modal-critique");
@@ -152,6 +159,7 @@ document.addEventListener("DOMContentLoaded", () => {
             lastTrigger = btn;
             modalTitle.textContent = data.title;
             modalStatus.textContent = data.status;
+            modalPeriod.textContent = data.period;
             modalSummary.textContent = data.summary;
             modalContext.textContent = data.context;
             modalGoal.textContent = data.goal;
