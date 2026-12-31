@@ -41,7 +41,7 @@ document.addEventListener("DOMContentLoaded", () => {
             goal: "Objectif : faire résoudre des énigmes contre la montre et comparer les scores grâce à un classement.",
             critique: [
                 "Prévoir trois missions d'emblée était ambitieux.",
-                "Le classement dépendait de PHP, ce qui a compliqué l'hébergement.",
+                "Le classement et la connexion dépendaient de PHP et d'une base de données, ce qui a compliqué les intéractions.",
                 "Un journal IA m'aurait permis de distinguer ce que j'ai écrit, vérifié ou repris."
             ],
             tags: ["JavaScript", "PHP", "HTML/CSS", "SQL"],
@@ -108,7 +108,7 @@ document.addEventListener("DOMContentLoaded", () => {
             period: "Février 2026",
             summary: "Un proof of concept en Python, mené à cinq.",
             context: "En spécialité NSI, notre équipe a travaillé sur la planification, la logique et l'interface.",
-            goal: "Objectif : montrer qu'une simulation de l'évolution en 2D était réalisable.",
+            goal: "Objectif : montrer qu'une simulation de l'évolution de la vie en 2D était réalisable.",
             critique: [
                 "La répartition des rôles et nos décisions auraient dû être mieux documentées.",
                 "Tester la logique plus tôt aurait facilité l'assemblage du travail de chacun.",

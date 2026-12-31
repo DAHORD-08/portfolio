@@ -89,6 +89,7 @@ a {
 .brand img {
     display: block;
     object-fit: contain;
+    border-radius: 6px;
 }
 
 .nav {
@@ -149,7 +150,7 @@ html[data-theme="light"] .theme-option--dark {
     display: grid;
     grid-template-columns: 1.7fr 1fr;
     gap: 56px;
-    align-items: end;
+    align-items: center;
     padding-top: 96px;
     padding-bottom: 72px;
 }
@@ -167,9 +168,23 @@ html[data-theme="light"] .theme-option--dark {
 }
 
 .lead {
-    max-width: 54ch;
+    max-width: 56ch;
     color: var(--text-muted2);
     margin-bottom: 28px;
+    text-align: justify;
+}
+
+.availability {
+    margin-top: 8px;
+    display: inline-block;
+    margin-bottom: 20px;
+    padding: 12px 18px;
+    border-radius: 8px;
+    background: var(--accent-soft);
+}
+
+.availability strong {
+    display: block;
 }
 
 .hero-actions,
@@ -200,32 +215,19 @@ html[data-theme="light"] .theme-option--dark {
     color: #0e1116;
 }
 
-.facts {
-    display: grid;
-    gap: 16px;
-    border-left: 3px solid var(--accent);
-    padding-left: 20px;
-}
-
-.facts dt {
-    font-weight: 600;
-}
-
-.facts dd {
-    color: var(--text-muted2);
-    font-size: .92rem;
-}
-
 .hero-side {
     display: flex;
     flex-direction: column;
-    gap: 60px;
+    align-items: center;
+    padding-right: 42px;
+    padding-bottom: 42px;
 }
 
 .hero-logo {
-    width: 100px;
-    height: 100px;
+    width: 180px;
+    height: 180px;
     object-fit: contain;
+    border-radius: 24px;
 }
 
 /* Sections */
@@ -286,6 +288,7 @@ html[data-theme="light"] .theme-option--dark {
 
 .card-desc {
     max-width: 65ch;
+    text-align: justify;
 }
 
 .card-note {
@@ -489,6 +492,7 @@ html[data-theme="light"] .theme-option--dark {
     display: grid;
     gap: 14px;
     max-width: 65ch;
+    text-align: justify;
 }
 
 .contact-text {
@@ -498,7 +502,8 @@ html[data-theme="light"] .theme-option--dark {
 .contact-links .btn {
     display: inline-flex;
     align-items: center;
-    gap: 10px;
+    gap: 8px;
+    padding: 3px 9px;
 }
 
 .site-footer {
@@ -562,6 +567,16 @@ body:has(.project-modal[open]) {
     .hero {
         padding-top: 48px;
         gap: 32px;
+    }
+
+    .hero-side {
+        align-items: flex-start;
+        padding-right: 0;
+    }
+
+    .hero-logo {
+        width: 120px;
+        height: 120px;
     }
 
     .section > *,
