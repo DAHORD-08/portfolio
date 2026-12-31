@@ -86,6 +86,11 @@ a {
     font-weight: 600;
 }
 
+.brand img {
+    display: block;
+    object-fit: contain;
+}
+
 .nav {
     display: flex;
     gap: 24px;
